@@ -1,0 +1,16 @@
+{
+  "camera_payload_crc32": 0,
+  "capture": {
+    "width": 64,
+    "height": 32,
+    "fps": 100
+  },
+  "measurements": {
+    "1000": {
+      "camera_receive_delay_ms": 117,
+      "host_anchor": "driver_ts_ns",
+      "anchor_delay_ms": 117,
+      "reference_episode": "simulation only"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "devices": [
+    {
+      "type": "ego_yctc",
+      "name": "ego",
+      "options": {
+        "device": "/dev/v4l/by-id/usb-YCTC_ZXCZ_SC235HGS_3346_STOUCHSN-20261028-CFGS-video-index0",
+        "exposure_us": 1000
+      }
+    }
+  ]
+}

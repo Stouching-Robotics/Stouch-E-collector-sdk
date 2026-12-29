@@ -1,0 +1,38 @@
+{
+  "devices": [
+    {
+      "type": "ego_yctc",
+      "name": "ego",
+      "options": {
+        "umi_owner": "umi_left",
+        "device": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.1:1.0-video-index0",
+        "exposure_us": 1000,
+        "exposure_when": "streaming"
+      }
+    },
+    {
+      "type": "umi",
+      "name": "umi_left",
+      "options": {
+        "side": "left",
+        "sync_mode": "hardware",
+        "rgb_device": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.2.2:1.0-video-index0",
+        "tactile_left": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.3:1.0-video-index0",
+        "tactile_right": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.4:1.0-video-index0",
+        "controller_port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_68:EE:8F:C6:0D:B4-if00",
+        "latency_ms": 115.71895630991914,
+        "rgb_offset_ms": 0,
+        "first_rgb_trigger": 2,
+        "rgb_exposure_us": 5000,
+        "hardware_driver_delta_ms": -132.228,
+        "hardware_tolerance_ms": 16.666666666666668
+      }
+    }
+  ],
+  "software_sync": {
+    "calibration": "../calibrations/umi_pc_20261119.json",
+    "window_s": 60,
+    "max_residual_ms": 5,
+    "pair_tolerance_ms": 20
+  }
+}

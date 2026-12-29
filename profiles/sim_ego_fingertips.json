@@ -1,0 +1,8 @@
+{
+  "storage": {"format": "raw"},
+  "devices": [
+    {"type": "sim_source", "name": "ego", "options": {"hz": 30}},
+    {"type": "sim_fingertip", "name": "left"},
+    {"type": "sim_fingertip", "name": "right"}
+  ]
+}

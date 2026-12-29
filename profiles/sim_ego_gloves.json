@@ -1,0 +1,32 @@
+{
+  "storage": {"format": "raw"},
+  "devices": [
+    {
+      "type": "sim_source",
+      "name": "ego",
+      "options": {
+        "software_clock": true,
+        "receive_delay_ms": 117,
+        "exposure_us": 1000
+      }
+    },
+    {
+      "type": "sim_glove",
+      "name": "left",
+      "options": {}
+    },
+    {
+      "type": "sim_glove",
+      "name": "right",
+      "options": {
+        "drift_ppm": -8000
+      }
+    }
+  ],
+  "software_sync": {
+    "calibration": "../calibrations/sim_ego_gloves.json",
+    "window_s": 60,
+    "max_residual_ms": 5,
+    "pair_tolerance_ms": 12
+  }
+}

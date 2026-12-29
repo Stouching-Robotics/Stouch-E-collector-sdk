@@ -1,0 +1,38 @@
+{
+  "schema": "umi-screen-offset/1",
+  "reference_episode": "umi_software_clock_5ms_20261119",
+  "rgb_exposure_us": 5000,
+  "rgb_host_anchor": "driver_ts_ns",
+  "method": "relative display-state interval midpoints; add RGB offset to driver CLOCK_MONOTONIC",
+  "display_intervals": {
+    "ego/stereo:left": {
+      "lower_ms": 59.278736,
+      "upper_ms": 58.868421,
+      "midpoint_ms": 59.0735785,
+      "nonoverlap_ms": 0.410315
+    },
+    "umi_left/rgb:rgb": {
+      "lower_ms": 54.314472,
+      "upper_ms": 53.314343,
+      "midpoint_ms": 53.8144075,
+      "nonoverlap_ms": 1.000129
+    }
+  },
+  "limitations": [
+    "display update about 16 ms, cameras 30 Hz; this is relative synchronization, not absolute exposure calibration",
+    "ego receive delay is reused from glove RGB reference",
+    "tactile receive delay 115.71895630991914 ms is user-requested reuse, not remeasured"
+  ],
+  "tactile_receive_delay_ms": 115.71895630991914,
+  "status": "invalid_precision_claim",
+  "candidate_rgb_offset_ms": 5.259171000000002,
+  "active_rgb_offset_ms": 0,
+  "decision": "The +5.259171 ms candidate was inferred from label generation times, not physical presentation/exposure times; not applied",
+  "measurement_semantics": "screen label differences only; absolute exposure error unmeasured",
+  "validation_label_difference_ms": {
+    "min": -47.684649,
+    "median": -15.7283165,
+    "max": 31.699003,
+    "absolute_p95": 16.845897
+  }
+}
