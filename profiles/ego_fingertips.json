@@ -1,0 +1,11 @@
+{
+  "devices": [
+    {"type": "ego_yctc", "name": "ego",
+     "options": {"device": "/dev/v4l/by-id/usb-YCTC_YCTC_SC235HGS_MIC_0152312181647-video-index0",
+                 "exposure_us": 1000}},
+    {"type": "fingertip", "name": "left",
+     "options": {"port": "/dev/serial/by-id/usb-STMicroelectronics_STM32_Virtual_ComPort_325F38723036-if00", "side": "left"}},
+    {"type": "fingertip", "name": "right",
+     "options": {"port": "/dev/serial/by-id/usb-STMicroelectronics_STM32_Virtual_ComPort_325738583036-if00", "side": "right"}}
+  ]
+}

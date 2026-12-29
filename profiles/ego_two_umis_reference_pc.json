@@ -1,0 +1,76 @@
+{
+  "devices": [
+    {
+      "type": "ego_yctc",
+      "name": "ego",
+      "options": {
+        "device": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.2:1.0-video-index0",
+        "exposure_us": 1000,
+        "exposure_when": "streaming",
+        "require_calibration": true
+      }
+    },
+    {
+      "type": "umi",
+      "name": "umi1",
+      "options": {
+        "stereo_device": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.1:1.0-video-index0",
+        "stereo_options": {
+          "exposure_us": 1000,
+          "exposure_when": "streaming"
+        },
+        "sync_mode": "hardware",
+        "rgb_device": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.2.2:1.0-video-index0",
+        "tactile_left": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.3:1.0-video-index0",
+        "tactile_right": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:2.3.4:1.0-video-index0",
+        "controller_port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_68:EE:8F:C6:0D:B4-if00",
+        "latency_ms": 115.71895630991914,
+        "rgb_offset_ms": 0,
+        "first_rgb_trigger": 2,
+        "rgb_exposure_us": 5000,
+        "hardware_driver_delta_ms": -132.6465,
+        "hardware_tolerance_ms": 16.666666666666668
+      }
+    },
+    {
+      "type": "umi",
+      "name": "umi2",
+      "options": {
+        "stereo_device": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:5.2.1:1.0-video-index0",
+        "stereo_options": {
+          "exposure_us": 1000,
+          "exposure_when": "streaming"
+        },
+        "sync_mode": "hardware",
+        "rgb_device": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:5.2.2.2:1.0-video-index0",
+        "tactile_left": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:5.2.3:1.0-video-index0",
+        "tactile_right": "/dev/v4l/by-path/pci-0000:0d:00.0-usb-0:5.2.4:1.0-video-index0",
+        "controller_port": "/dev/serial/by-id/usb-Espressif_USB_JTAG_serial_debug_unit_68:EE:8F:C6:0D:A0-if00",
+        "latency_ms": 115.71895630991914,
+        "rgb_offset_ms": 0,
+        "first_rgb_trigger": 2,
+        "rgb_exposure_us": 5000,
+        "hardware_driver_delta_ms": -132.656,
+        "hardware_tolerance_ms": 16.666666666666668
+      }
+    }
+  ],
+  "software_sync": {
+    "calibration": "../calibrations/umi_pc_20261119.json",
+    "window_s": 60,
+    "max_residual_ms": 5,
+    "pair_tolerance_ms": 20
+  },
+  "storage": {
+    "enabled": true,
+    "backend": "ffmpeg",
+    "hardware": "auto",
+    "take_index": 0,
+    "glove_compensation_ms": 100,
+    "queue_capacity": 1024,
+    "queue_bytes": 268435456,
+    "row_group_rows": 256,
+    "baseline_frames": 5,
+    "finish_timeout_s": 30
+  }
+}

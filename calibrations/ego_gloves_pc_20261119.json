@@ -1,0 +1,39 @@
+{
+  "schema": "collector-software-sync-calibration/1",
+  "camera_payload_crc32": 558161692,
+  "capture": {
+    "width": 3200,
+    "height": 1200,
+    "fps": 30
+  },
+  "measurements": {
+    "1000": {
+      "camera_receive_delay_ms": 115.71895630991914,
+      "agreement": 0.9831649831649831,
+      "reference_episode": "gld1_fixed_preflight_20261119",
+      "offset_interval_us": [
+        -115300.0,
+        -115200.0
+      ],
+      "reference_device": "2071376F3032",
+      "meaning": "camera exposure midpoint to host receive delay; not pressure/contact latency",
+      "host_anchor": "driver_ts_ns",
+      "receive_minus_driver_ms": 1.6686926953642385,
+      "anchor_delay_ms": 114.0502636145549
+    },
+    "2000": {
+      "camera_receive_delay_ms": 117.17341070239075,
+      "agreement": 0.9959862385321101,
+      "reference_episode": "gld1_p4_short_20261119",
+      "offset_interval_us": [
+        -117300.0,
+        -116000.0
+      ],
+      "reference_device": "2071376F3032",
+      "meaning": "camera exposure midpoint to host receive delay; not pressure/contact latency",
+      "host_anchor": "driver_ts_ns",
+      "receive_minus_driver_ms": 1.6451435876803553,
+      "anchor_delay_ms": 115.5282671147104
+    }
+  }
+}

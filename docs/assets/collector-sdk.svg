@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title desc">
+  <title id="title">Stouch Collector · Python SDK  /  CLI</title>
+  <desc id="desc">单只 UMI 的五路数据对齐示意图。竖线标出同一时刻的双目、RGB、左右触觉与夹爪状态。</desc>
+  <defs>
+    <linearGradient id="base" x1="0" x2="1" y1="0" y2="0.3">
+      <stop stop-color="#081827"/>
+      <stop offset="1" stop-color="#102c41"/>
+    </linearGradient>
+    <linearGradient id="signals">
+      <stop stop-color="#42708a"/>
+      <stop offset=".47" stop-color="#88d4ec"/>
+      <stop offset="1" stop-color="#4d7b99"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="264" rx="14" fill="url(#base)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M56 60h6V44h-6z M67 64h6V40h-6z M78 60h6V44h-6z" fill="#5de6cf"/>
+    <text x="100" y="58" font-size="17" font-weight="bold" letter-spacing="3" fill="#b5d0de">STOUCHING ROBOTICS</text>
+    <text x="52" y="155" font-size="76" font-weight="bold" letter-spacing="-3" fill="#f6fbff">Collector</text>
+    <text x="55" y="209" font-size="31" fill="#b8d9ea">Python SDK  /  CLI</text>
+  </g>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="bold" letter-spacing="1" fill="#b3cfde">
+    <text x="488" y="58">STEREO</text>
+    <text x="488" y="98">RGB</text>
+    <text x="488" y="138">TACTILE L</text>
+    <text x="488" y="178">TACTILE R</text>
+    <text x="488" y="218">GRIP</text>
+  </g>
+  <path d="M608 26v210 M646 26v210 M684 26v210 M722 26v210 M760 26v210 M798 26v210 M836 26v210 M874 26v210 M912 26v210 M950 26v210 M988 26v210 M1026 26v210 M1064 26v210 M1102 26v210 M1140 26v210" stroke="#294558" stroke-dasharray="2 5"/>
+  <path d="M588 52h572 M588 92h572 M588 132h572 M588 172h572 M588 212h572" stroke="#315366"/>
+  <rect x="855" y="25" width="38" height="214" rx="5" fill="#42f1d0" fill-opacity=".1"/>
+  <path d="M874 27v209" stroke="#57e4ca" stroke-width="1.5"/>
+  <path d="M868 23h12l-6 8z M868 241h12l-6-8z" fill="#68f1d8"/>
+  <g fill="#153448" stroke="url(#signals)" stroke-width="1.8">
+    <path d="M597 42h22v20h-22z m11 0v20 M635 42h22v20h-22z m11 0v20 M673 42h22v20h-22z m11 0v20 M711 42h22v20h-22z m11 0v20 M749 42h22v20h-22z m11 0v20 M787 42h22v20h-22z m11 0v20 M825 42h22v20h-22z m11 0v20 M863 42h22v20h-22z m11 0v20 M901 42h22v20h-22z m11 0v20 M939 42h22v20h-22z m11 0v20 M977 42h22v20h-22z m11 0v20 M1015 42h22v20h-22z m11 0v20 M1053 42h22v20h-22z m11 0v20 M1091 42h22v20h-22z m11 0v20 M1129 42h22v20h-22z m11 0v20"/>
+    <path d="M597 83h22v18h-22z M635 83h22v18h-22z M673 83h22v18h-22z M711 83h22v18h-22z M749 83h22v18h-22z M787 83h22v18h-22z M825 83h22v18h-22z M863 83h22v18h-22z M901 83h22v18h-22z M939 83h22v18h-22z M977 83h22v18h-22z M1015 83h22v18h-22z M1053 83h22v18h-22z M1091 83h22v18h-22z M1129 83h22v18h-22z"/>
+  </g>
+  <g fill="none" stroke="#75bad6" stroke-linecap="round" stroke-width="3.5">
+    <path transform="translate(0 132)" d="M602 -1.9v3.8 M608 -3.0v6.0 M614 -2.3v4.6
+      M640 -2.6v5.1 M646 -4.0v8.0 M652 -3.0v6.1
+      M678 -2.6v5.1 M684 -4.0v8.0 M690 -3.0v6.1
+      M716 -3.2v6.4 M722 -5.0v10.0 M728 -3.8v7.6
+      M754 -4.2v8.3 M760 -6.5v13.0 M766 -4.9v9.9
+      M792 -3.5v7.0 M798 -5.5v11.0 M804 -4.2v8.4
+      M830 -4.5v9.0 M836 -7.0v14.0 M842 -5.3v10.6
+      M868 -6.4v12.8 M874 -10.0v20.0 M880 -7.6v15.2
+      M906 -6.7v13.4 M912 -10.5v21.0 M918 -8.0v16.0
+      M944 -5.8v11.5 M950 -9.0v18.0 M956 -6.8v13.7
+      M982 -5.1v10.2 M988 -8.0v16.0 M994 -6.1v12.2
+      M1020 -3.5v7.0 M1026 -5.5v11.0 M1032 -4.2v8.4
+      M1058 -2.9v5.8 M1064 -4.5v9.0 M1070 -3.4v6.8
+      M1096 -2.2v4.5 M1102 -3.5v7.0 M1108 -2.7v5.3
+      M1134 -2.2v4.5 M1140 -3.5v7.0 M1146 -2.7v5.3"/>
+    <path transform="translate(0 172)" d="M602 -2.2v4.5 M608 -3.5v7.0 M614 -2.7v5.3
+      M640 -2.2v4.5 M646 -3.5v7.0 M652 -2.7v5.3
+      M678 -1.9v3.8 M684 -3.0v6.0 M690 -2.3v4.6
+      M716 -2.9v5.8 M722 -4.5v9.0 M728 -3.4v6.8
+      M754 -3.2v6.4 M760 -5.0v10.0 M766 -3.8v7.6
+      M792 -4.2v8.3 M798 -6.5v13.0 M804 -4.9v9.9
+      M830 -4.8v9.6 M836 -7.5v15.0 M842 -5.7v11.4
+      M868 -5.1v10.2 M874 -8.0v16.0 M880 -6.1v12.2
+      M906 -6.1v12.2 M912 -9.5v19.0 M918 -7.2v14.4
+      M944 -7.0v14.1 M950 -11.0v22.0 M956 -8.4v16.7
+      M982 -6.1v12.2 M988 -9.5v19.0 M994 -7.2v14.4
+      M1020 -5.1v10.2 M1026 -8.0v16.0 M1032 -6.1v12.2
+      M1058 -4.2v8.3 M1064 -6.5v13.0 M1070 -4.9v9.9
+      M1096 -3.5v7.0 M1102 -5.5v11.0 M1108 -4.2v8.4
+      M1134 -2.6v5.1 M1140 -4.0v8.0 M1146 -3.0v6.1"/>
+  </g>
+  <path d="M590 202h126q25 0 50 11t50 10h134q28 0 54-10t50-11h103" stroke="#75bad6" stroke-width="3" fill="none"/>
+  <g fill="#5de6cf" stroke="#5de6cf">
+    <path d="M863 42h22v20h-22z M863 83h22v18h-22z" stroke-width="2"/>
+    <path d="M874 42v20" stroke="#10414b" stroke-width="2"/>
+    <path d="M868 126v12 M874 122v20 M880 125v14 M868 167v10 M874 164v16 M880 166v12" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="874" cy="223" r="6" stroke="#153448" stroke-width="2"/>
+  </g>
+</svg>

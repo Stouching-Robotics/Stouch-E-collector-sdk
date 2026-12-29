@@ -1,0 +1,42 @@
+{
+  "schema": "umi-hardware-association/1",
+  "first_rgb_trigger": 2,
+  "rule": "P2 startup anchor; advance by 30 Hz external pulse periods in driver SOE timestamps; retain native sequence gaps",
+  "standalone_reference": {
+    "episode": "umi_hw_preflight_20261119",
+    "first_source_trigger": 4,
+    "first_rgb_buffer_seq": 2,
+    "optical_equal_state": 181,
+    "optical_comparable": 181,
+    "alternative_first_trigger_equal": {
+      "1": 67,
+      "3": 67
+    },
+    "driver_delta_reference_ms": -132.228
+  },
+  "common_source_reference": {
+    "episode": "umi_shared_preflight_20261119",
+    "source_usb_port": "1-2.2",
+    "left_usb_port": "1-2.3.2.2",
+    "right_usb_port": "1-5.2.2.2",
+    "first_source_trigger": 5,
+    "driver_delta_ms": {
+      "umi_left": -132.6465,
+      "umi_right": -132.656
+    },
+    "optical_equal_states": {
+      "left": 182,
+      "right": 182
+    },
+    "optical_comparable": 182
+  },
+  "semantics": "driver deltas validate packet association; they are not exposure-time offsets",
+  "tactile_receive_delay_ms": 115.71895630991914,
+  "nominal_trigger_hz": 30,
+  "observed_missing_source_triggers": [
+    10434,
+    16225
+  ],
+  "hidden_trigger_gap": 16225,
+  "legacy_capture_trigger_ids_corrected": 1779
+}

@@ -1,0 +1,28 @@
+{
+  "devices": [
+    {
+      "type": "ego_yctc",
+      "name": "ego",
+      "options": {
+        "device": "@device_pnp_\\\\?\\usb#vid_1d6b&pid_0004&mi_00#8&36593738&0&0000#{65e8773d-8f56-11d0-a3b9-00a0c9223196}\\global",
+        "exposure_us": 2000
+      }
+    },
+    {
+      "type": "glove",
+      "name": "left",
+      "options": {
+        "port": "COM43",
+        "side": "left"
+      }
+    },
+    {
+      "type": "glove",
+      "name": "right",
+      "options": {
+        "port": "COM54",
+        "side": "right"
+      }
+    }
+  ]
+}

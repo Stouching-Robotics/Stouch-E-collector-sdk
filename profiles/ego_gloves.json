@@ -1,0 +1,34 @@
+{
+  "devices": [
+    {
+      "type": "ego_yctc",
+      "name": "ego",
+      "options": {
+        "device": "/dev/v4l/by-id/usb-YCTC_ZXCZ_SC235HGS_3346_STOUCHSN-20261028-CFGS-video-index0",
+        "exposure_us": 1000
+      }
+    },
+    {
+      "type": "glove",
+      "name": "left",
+      "options": {
+        "port": "/dev/serial/by-id/usb-STMicroelectronics_STM32_Virtual_ComPort_2071376F3032-if00",
+        "side": "left"
+      }
+    },
+    {
+      "type": "glove",
+      "name": "right",
+      "options": {
+        "port": "/dev/serial/by-id/usb-STMicroelectronics_STM32_Virtual_ComPort_2074376F3032-if00",
+        "side": "right"
+      }
+    }
+  ],
+  "software_sync": {
+    "calibration": "../calibrations/ego_gloves_pc_20261119.json",
+    "window_s": 60,
+    "max_residual_ms": 5,
+    "pair_tolerance_ms": 12
+  }
+}

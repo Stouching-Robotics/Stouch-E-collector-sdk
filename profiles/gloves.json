@@ -1,0 +1,24 @@
+{
+  "devices": [
+    {
+      "type": "glove",
+      "name": "left",
+      "options": {
+        "port": "/dev/serial/by-id/usb-STMicroelectronics_STM32_Virtual_ComPort_2071376F3032-if00",
+        "side": "left"
+      }
+    },
+    {
+      "type": "glove",
+      "name": "right",
+      "options": {
+        "port": "/dev/serial/by-id/usb-STMicroelectronics_STM32_Virtual_ComPort_2074376F3032-if00",
+        "side": "right"
+      }
+    }
+  ],
+  "software_sync": {
+    "window_s": 60,
+    "max_residual_ms": 5
+  }
+}

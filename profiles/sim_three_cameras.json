@@ -1,0 +1,8 @@
+{
+  "storage": {"format": "raw"},
+  "devices": [
+    {"type": "sim_source", "name": "ego", "options": {"hz": 30}},
+    {"type": "decxin_sim", "name": "wrist_left", "options": {"port": 0, "nominal_hz": 30}},
+    {"type": "decxin_sim", "name": "wrist_right", "options": {"port": 1, "nominal_hz": 30}}
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "board": "Luckfox Aura RV1126B",
+  "architecture": "aarch64",
+  "compatible": [
+    "rockchip,rv1126b",
+    "luckfox,aura"
+  ],
+  "source": "RV1126B aarch64 MPP/RGA snapshot + Debian 13 GStreamer parser/muxer plugins (isomp4, jpeg, jpegformat, videoparsersbad, gstcodecparsers)",
+  "reference_program": "RV1126_hotfix_20261118/source/profiles/umi",
+  "hardware_tested_in_this_change": false,
+  "sha256": {
+    "lib/librockchip_mpp.so.0": "1aca0bed4ba184f5fef4841e381e8b9918983df02ebfd8c3983c6919acdc8bc5",
+    "lib/librockchip_mpp.so.1": "1aca0bed4ba184f5fef4841e381e8b9918983df02ebfd8c3983c6919acdc8bc5",
+    "gstreamer/libgstrockchipmpp.so": "3d8ba46034f29d638736e77f66f7dd9f5dafa56c1b28245998ce3aede6862865",
+    "lib/librga.so.2.1.0": "71596d77c60d15463d358c50f140c3a658267dd44dc54919f48233b0e3b46504",
+    "lib/librga.so.2": "71596d77c60d15463d358c50f140c3a658267dd44dc54919f48233b0e3b46504",
+    "lib/libgstcodecparsers-1.0.so.0": "3ab9169ed29bb864c3aaedbd56e8f9f79f618a9811f8df271a314876a460a3d9",
+    "gstreamer/libgstisomp4.so": "91e6fbe332c7b7d41d1d3e6d94d221da7a3caf5f1b734a3d874b7d358cd7ed4b",
+    "gstreamer/libgstjpeg.so": "cfa1c0906f5d82b2e222615da21fdbdd6165d146aff91f628326a99df49c328d",
+    "gstreamer/libgstjpegformat.so": "580630d279e29c0100027f69900fb3e0366087dc61728533d075cdbb2ea23a6e",
+    "gstreamer/libgstvideoparsersbad.so": "90a80f9727460f3dc65f0dccfc09ad2f438f531c92c2fa1c4b29a2af97721d60"
+  },
+  "system_requirements": [
+    "matching Rockchip kernel MPP driver",
+    "GStreamer core/app/video/base/good and h264parse/mp4mux",
+    "libdrm",
+    "glib/gobject",
+    "aarch64 glibc runtime"
+  ],
+  "input_protocol": "RVF1 little-endian 32-byte header, complete compressed or RGB frames with explicit PTS/duration",
+  "buffer_policy": "appsrc one frame and 2 MiB, NV12 one frame per queue, compressed storage queue 4 MiB/32 packets; parent queue separately bounded"
+}
